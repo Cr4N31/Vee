@@ -283,7 +283,7 @@ function BitmojiPage({ onUnlocked }) {
           style={{ background:"rgba(120,0,40,0.55)", backdropFilter:"blur(3px)" }}>
           <div className="text-center px-8 py-6 rounded-2xl"
             style={{ background:"rgba(255,255,255,0.95)", border:"3px solid #ff4da6",
-              boxShadow:"0 0 40px rgba(255,77,166,0.5)", animation:"popIn 0.4s ease-out",
+              boxShadow:"0 0 40px rgba(255,77,166,0.5)", animation:"popIn 0.1s ease-in",
               fontFamily:"'Comic Sans MS',cursive" }}>
             <div style={{ fontSize:"3rem", marginBottom:"8px" }}>🔒</div>
             <div style={{ color:"#c2006a", fontSize:"1.15rem", fontWeight:"bold", marginBottom:"4px" }}>Nice try!</div>
