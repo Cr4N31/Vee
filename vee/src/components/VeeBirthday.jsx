@@ -7,7 +7,7 @@ const LETTER  = `Heyyy Vee, Happy birthday 🎀
 
 I'm not good with words so you're gonna have to go easy on me with this, I'm trying my best here lol.
 
-Over the years you've really grown on me and I honestly didn't think we'd make it this long ever since we met that night, but getting to know you, hanging out even though once (I do aim to do better when I'm done here), the calls, the jokes, everything.. it's been a really fun ride.
+Over the years you've really grown on me and I honestly didn't think we'd make it this long ever since we met that night, but getting to know you, hanging out even though once, the calls, the jokes, everything.. it's been a really fun ride.
 
 I may not be able to convey my emotions properly but you really do mean a lot to me and I wish you the best birthday you could possibly have and most importantly God's blessings over your life and endeavours. 🤍`;
 const GOAL    = 100;
